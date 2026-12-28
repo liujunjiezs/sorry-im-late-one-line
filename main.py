@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Sorry for the late reply — I read this holding groceries, "
-    "answered with my eyebrows, and forgot eyebrows don't have a send button."
+    "Sorry, I drafted this reply 14 times, fired every version of me "
+    "that wrote one, and silence got the job."
 )
 
 MAX_CHARACTERS = 160

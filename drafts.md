@@ -27,3 +27,22 @@ Candidates, with why each was kept or cut:
    with my eyebrows, and forgot eyebrows don't have a send button."
    A scene you can see, a plausible cause (hands full), and the
    punchline is the last three words. This is the one that ships.
+
+## Round 2 revision
+
+The eyebrows line placed 1042 of 2953 in round 2: charming, but too
+whimsical to beat thousands of plausible excuses head to head. The
+revision aims shorter, more self-deprecating, with the punchline last:
+
+- "Sorry for the late reply — I saw this and thought, \"I'll answer when
+  I can be normal about it.\" Normal is still loading."
+  Relatable, but the loading joke is familiar.
+- "Sorry for the late reply. I kept opening this like a fridge, hoping
+  a better personality had appeared inside."
+  A fresh image; the excuse itself is thinner.
+- "Sorry for the late reply — I meant to answer instantly, then spent
+  an hour rehearsing how casual \"instantly\" should sound."
+  Meta and true, a breath too long.
+- "Sorry, I drafted this reply 14 times, fired every version of me
+  that wrote one, and silence got the job."
+  A concrete number, an escalation, and silence as the hire. Ships.
